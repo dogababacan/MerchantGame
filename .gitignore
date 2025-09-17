@@ -1,0 +1,42 @@
+# Unity generated files
+Library/
+Temp/
+Logs/
+UserSettings/
+Obj/
+Build/
+Builds/
+.vs/
+.vscode/
+*.tmp
+*.temp
+*.log
+
+# Unity auto-generated
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Unity specific
+sysinfo.txt
+*.stackdump
+crash.dmp

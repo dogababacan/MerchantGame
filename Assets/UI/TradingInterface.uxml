@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/TradingInterface.uss?fileID=7433441132597879392&amp;guid=122a57960e0794d4fb15738d3d1c929c&amp;type=3#TradingInterface" />
+    <ui:VisualElement name="trading-panel" class="trading-panel" style="display: none;">
+        <ui:VisualElement name="header" class="header">
+            <ui:Label name="merchant-name" text="Merchant Name" class="merchant-name" />
+            <ui:Label name="player-coins" text="Coins: 100" class="player-coins" />
+            <ui:Button name="close-button" text="✕" class="close-button" />
+        </ui:VisualElement>
+        <ui:VisualElement name="content" class="content">
+            <ui:VisualElement name="merchant-section" class="inventory-section">
+                <ui:Label text="Merchant Items" class="section-title" />
+                <ui:ScrollView name="merchant-items-list" class="items-list" />
+            </ui:VisualElement>
+            <ui:VisualElement name="player-section" class="inventory-section">
+                <ui:Label text="Your Items" class="section-title" />
+                <ui:ScrollView name="player-items-list" class="items-list" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

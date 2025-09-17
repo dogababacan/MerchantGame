@@ -1,0 +1,93 @@
+/* Top HUD */
+.top-hud {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.coins-display {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: rgb(255, 215, 0);
+    font-size: 18px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border-color: rgb(100, 100, 100);
+    border-width: 1px;
+    -unity-font-style: bold;
+}
+
+/* Center UI */
+.center-ui {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    align-items: center;
+    justify-content: center;
+}
+
+.interaction-prompt {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border-color: rgb(255, 215, 0);
+    border-width: 2px;
+    -unity-font-style: bold;
+    white-space: nowrap;
+}
+
+/* Bottom Notifications */
+.bottom-ui {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    translate: -50% 0;
+    align-items: center;
+}
+
+.notification-panel {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border-width: 2px;
+    max-width: 400px;
+    min-width: 200px;
+}
+
+.notification-text {
+    color: white;
+    font-size: 16px;
+    text-align: middle-center;
+    white-space: normal;
+    -unity-font-style: bold;
+}
+
+/* Notification Types */
+.notification-success {
+    background-color: rgba(50, 150, 50, 0.9);
+    border-color: rgb(100, 200, 100);
+}
+
+.notification-error {
+    background-color: rgba(150, 50, 50, 0.9);
+    border-color: rgb(200, 100, 100);
+}
+
+.notification-info {
+    background-color: rgba(50, 100, 150, 0.9);
+    border-color: rgb(100, 150, 200);
+}
+
+/* Animations */
+.notification-panel {
+    transition-property: opacity;
+    transition-duration: 0.3s;
+}
+
+.interaction-prompt {
+    transition-property: opacity;
+    transition-duration: 0.2s;
+}

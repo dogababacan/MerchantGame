@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/GameHUD.uss?fileID=7433441132597879392&amp;guid=9a6d1ac0608c8a34ba1a23adad85de5f&amp;type=3#GameHUD" />
+    <ui:VisualElement name="top-hud" class="top-hud">
+        <ui:Label name="player-coins-hud" text="Coins: 100" class="coins-display" />
+    </ui:VisualElement>
+    <ui:VisualElement name="center-ui" class="center-ui">
+        <ui:Label name="interaction-prompt" text="Press E to trade" class="interaction-prompt" style="display: none;" />
+    </ui:VisualElement>
+    <ui:VisualElement name="bottom-ui" class="bottom-ui">
+        <ui:VisualElement name="notification-panel" class="notification-panel" style="display: none;">
+            <ui:Label name="notification-message" text="Notification message" class="notification-text" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

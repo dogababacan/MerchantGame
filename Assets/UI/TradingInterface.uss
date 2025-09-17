@@ -1,0 +1,177 @@
+/* Main Trading Panel */
+.trading-panel {
+    position: absolute;
+    width: 800px;
+    height: 600px;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    background-color: rgba(0, 0, 0, 0.9);
+    border-color: rgb(100, 100, 100);
+    border-width: 2px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Header */
+.header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: rgba(50, 50, 50, 0.8);
+    border-radius: 5px;
+}
+
+.merchant-name {
+    font-size: 24px;
+    color: rgb(255, 215, 0);
+    -unity-font-style: bold;
+}
+
+.player-coins {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.close-button {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    background-color: rgb(150, 50, 50);
+    color: white;
+    border-width: 0;
+    border-radius: 15px;
+}
+
+.close-button:hover {
+    background-color: rgb(200, 50, 50);
+}
+
+/* Main Content */
+.content {
+    flex-direction: row;
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+.inventory-section {
+    width: 48%;
+    background-color: rgba(30, 30, 30, 0.8);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.section-title {
+    font-size: 18px;
+    color: rgb(200, 200, 200);
+    -unity-font-style: bold;
+    margin-bottom: 10px;
+    text-align: upper-center;
+}
+
+/* Items List */
+.items-list {
+    flex-grow: 1;
+    background-color: rgba(20, 20, 20, 0.5);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+/* Individual Items */
+.item-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    margin: 3px 0;
+    background-color: rgba(60, 60, 60, 0.6);
+    border-radius: 5px;
+    min-height: 40px;
+}
+
+.item-container:hover {
+    background-color: rgba(80, 80, 80, 0.8);
+}
+
+.item-info {
+    flex-grow: 1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-name {
+    color: rgb(220, 220, 220);
+    font-size: 14px;
+    -unity-font-style: bold;
+    flex-grow: 1;
+}
+
+.item-price {
+    color: rgb(255, 215, 0);
+    font-size: 14px;
+    margin-right: 10px;
+}
+
+.item-quantity {
+    color: rgb(200, 200, 200);
+    font-size: 12px;
+    margin-right: 10px;
+    min-width: 30px;
+}
+
+/* Buttons */
+.buy-button {
+    background-color: rgb(50, 150, 50);
+    color: white;
+    border-width: 0;
+    border-radius: 5px;
+    width: 60px;
+    height: 25px;
+    font-size: 12px;
+}
+
+.buy-button:hover {
+    background-color: rgb(70, 170, 70);
+}
+
+.sell-button {
+    background-color: rgb(150, 100, 50);
+    color: white;
+    border-width: 0;
+    border-radius: 5px;
+    width: 60px;
+    height: 25px;
+    font-size: 12px;
+}
+
+.sell-button:hover {
+    background-color: rgb(170, 120, 70);
+}
+
+.buy-button:disabled,
+.sell-button:disabled {
+    background-color: rgb(100, 100, 100);
+    color: rgb(150, 150, 150);
+}
+
+/* Scrollview styling */
+.unity-scroll-view__content-viewport {
+    flex-grow: 1;
+}
+
+.unity-scroller--vertical {
+    width: 16px;
+}
+
+.unity-base-slider__dragger {
+    background-color: rgb(100, 100, 100);
+    border-radius: 8px;
+}
+
+.unity-base-slider__tracker {
+    background-color: rgba(50, 50, 50, 0.8);
+}
